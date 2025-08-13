@@ -1,0 +1,9 @@
+             name              |     region      | population 
+-------------------------------+-----------------+------------
+ Holy See (Vatican City State) | Southern Europe |       1000
+ Gibraltar                     | Southern Europe |      25000
+ San Marino                    | Southern Europe |      27000
+ Andorra                       | Southern Europe |      78000
+ Malta                         | Southern Europe |     380200
+(5 rows)
+
